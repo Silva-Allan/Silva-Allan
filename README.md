@@ -1,58 +1,46 @@
-<a align="center" href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&duration=4000&pause=500&width=500&lines=Ol%C3%A1%2C+%C3%A9+um+prazer+t%C3%AA-lo+aqui" alt="Typing SVG" /></a>
-
-<h3 align="center">I'm an 18-year-old developer from Brazil, currently studying high school and the Technical Course in Systems Development at Federal Institute of Science and Technology of Santa Catarina (IFSC).<br> Feel free to look at my repositories!</h3>
-
----
-
 <div align="center">
-  <img src="https://img.shields.io/badge/Status-Active-green?style=for-the-badge&logo=appveyor" alt="Status Badge" />
-  <img src="https://img.shields.io/badge/Level-Intermediate-blue?style=for-the-badge" alt="Level Badge" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=620&lines=Full-Stack+Developer;TypeScript+%C2%B7+React+%C2%B7+React+Native+%C2%B7+NestJS;Building+Nexus+Athletics" alt="Full-Stack Developer · TypeScript · React · React Native · NestJS" />
+
 </div>
 
----
+### `$ whoami`
 
-### My Tech Stack
+```yaml
+name:      Allan Silva
+role:      Full-Stack Developer @ MentorWeb
+building:  Nexus Athletics  # training management platform for coaches & athletes
+education: Técnico em Desenvolvimento de Sistemas — IFSC
+location:  Brazil
+```
 
+### `$ cat stack.json`
+
+| Layer | Tech |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=ts,js,python,java" height="38" alt="TypeScript, JavaScript, Python, Java" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" height="38" alt="React, Next.js, Tailwind, HTML, CSS" /> |
+| **Mobile** | <img src="https://skillicons.dev/icons?i=react" height="38" alt="React Native" /> &nbsp; ![Expo](https://img.shields.io/badge/Expo_Router-000020?style=flat-square&logo=expo&logoColor=white) |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,nestjs" height="38" alt="Node.js, NestJS" /> |
+| **Tooling** | <img src="https://skillicons.dev/icons?i=git,github,vscode" height="38" alt="Git, GitHub, VS Code" /> |
+
+### `$ git log --oneline -3 nexus`
+
+```text
+feat(mobile):  React Native + Expo Router app (TypeScript)
+feat(api):     NestJS backend with Handlebars-templated transactional email
+feat(ai):      LLM-assisted training plan generation from structured JSON (warmup / main / cooldown blocks)
+```
+
+### `$ ./stats.sh`
+
+<!-- Public github-readme-stats instance is rate-limited. If cards fail to load, deploy your own: https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own -->
 <div align="center">
-  <img href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="50" alt="JavaScript" />
-  <img width="15" />
-  <img href="https://www.typescriptlang.org/docs/" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="50" alt="TypeScript" />
-  <img width="15" />
-  <img href="https://pt-br.legacy.reactjs.org/docs/getting-started.html" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="50" alt="React" />
-  <img width="15" />
-  <img href="https://nextjs.org/docs" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="50" alt="Next.js" />
-  <img width="15" />
-  <img href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="50" alt="HTML5" />
-  <img width="15" />
-  <img href="https://developer.mozilla.org/en-US/docs/Web/CSS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="50" alt="CSS3" />
-  <img width="15" />
-  <img href="https://www.python.org/doc/" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="50" alt="Python" />
-  <img width="15" />
-  <img href="https://docs.oracle.com/en/java/" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="50" alt="Java" />
-  <img width="15" />
-  <img href="https://v2.tailwindcss.com/docs" src="https://www.luisllamas.es/img/tailwind-icon.svg" height="45" alt="TailwindCSS" />
-  <img width="15" />
-  <img src="https://fekir.info/multimedia/git.png" height="50" alt="Git" />
-  <img width="15" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Silva-Allan&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Silva-Allan&layout=compact&hide_border=true&theme=github_dark&langs_count=6" alt="Top languages" />
 </div>
 
----
+### `$ contact`
 
-### Connect with Me
-
-<div align="center" >
-  <a href="https://www.instagram.com/silvaa__allan/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="50" height="35" alt="Instagram" /></a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=allangabrielsilva0602@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="50" height="35" alt="Gmail" /></a>
-</div>
-
----
-
-### GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Silva-Allan&show_icons=true&theme=radical" alt="GitHub Stats" />
-  <img width="15" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Silva-Allan&layout=compact&theme=radical" alt="Top Languages" />
-</div>
+[![Email](https://img.shields.io/badge/allangabrielsilva0602@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:allangabrielsilva0602@gmail.com)
+[![Instagram](https://img.shields.io/badge/@silvaa__allan-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/silvaa__allan/)
